@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZWiK Police</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <a class="logo" href="#" aria-label="ZWiK Police – strona główna">
+        <img src="./assets/02-logo2b-preview-rev-2-1.png" alt="ZWiK Police" />
+      </a>
+      <nav class="main-nav" aria-label="Główna nawigacja">
+
+        <!-- Baza wiedzy ZWiK -->
+        <div class="nav-item has-dropdown">
+          <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+            Baza wiedzy ZWiK <span class="nav-chev"></span>
+          </button>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner cols-2">
+              <div class="nav-col">
+                <p class="nav-group-label">Strefa ZWiK</p>
+                <a class="nav-dropdown-item" href="#">O nas</a>
+                <a class="nav-dropdown-item" href="#">Realizacje ZWiK</a>
+                <a class="nav-dropdown-item" href="#">Jakość wody</a>
+                <a class="nav-dropdown-item" href="#">Taryfy / opłaty</a>
+                <a class="nav-dropdown-item" href="#">Wieloletni plan rozwoju</a>
+                <a class="nav-dropdown-item" href="#">Dokumenty prawne</a>
+                <a class="nav-dropdown-item" href="#">Pytania i odpowiedzi</a>
+                <a class="nav-dropdown-item" href="#">RODO</a>
+              </div>
+              <div class="nav-col">
+                <p class="nav-group-label">Strefa edukacji</p>
+                <a class="nav-dropdown-item" href="#">Akcja edukacja</a>
+                <a class="nav-dropdown-item" href="#">Skąd się bierze woda w kranie?</a>
+                <a class="nav-dropdown-item" href="#">Co z tym ściekiem?</a>
+                <a class="nav-dropdown-item" href="#">Pytania i odpowiedzi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dla klienta -->
+        <div class="nav-item has-dropdown">
+          <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+            Dla klienta <span class="nav-chev"></span>
+          </button>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner cols-2">
+              <div class="nav-col">
+                <p class="nav-group-label">Załatw sprawę</p>
+                <a class="nav-dropdown-item" href="#">Awarie / zgłoszenia</a>
+                <a class="nav-dropdown-item" href="#">Przyłączenia do sieci</a>
+                <a class="nav-dropdown-item" href="#">Odpłatne przejęcie urządzeń</a>
+                <a class="nav-dropdown-item" href="#">Zawarcie umowy</a>
+                <a class="nav-dropdown-item" href="#">e-Faktura</a>
+                <a class="nav-dropdown-item" href="#">Reklamacje</a>
+                <a class="nav-dropdown-item" href="#">Formularze / wnioski</a>
+                <a class="nav-dropdown-item" href="#">Usługi</a>
+              </div>
+              <div class="nav-col">
+                <p class="nav-group-label">Projektanci / wykonawcy</p>
+                <a class="nav-dropdown-item" href="#">Wytyczne i standardy</a>
+                <a class="nav-dropdown-item" href="#">Procedury</a>
+                <a class="nav-dropdown-item" href="#">Dokumenty</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Przetargi -->
+        <div class="nav-item has-dropdown">
+          <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+            Przetargi <span class="nav-chev"></span>
+          </button>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner cols-2 cols-narrow">
+              <div class="nav-col">
+                <p class="nav-group-label">Projekty UE</p>
+                <a class="nav-dropdown-item" href="#">Feniks</a>
+                <a class="nav-dropdown-item" href="#">KPO</a>
+              </div>
+              <div class="nav-col">
+                <p class="nav-group-label">Projekty własne</p>
+                <a class="nav-dropdown-item" href="#">Inwestycje</a>
+                <a class="nav-dropdown-item" href="#">Zamówienia</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aktualności -->
+        <div class="nav-item has-dropdown">
+          <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+            Aktualności <span class="nav-chev"></span>
+          </button>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner cols-1">
+              <div class="nav-col">
+                <a class="nav-dropdown-item" href="#">Awarie / zgłoszenia</a>
+                <a class="nav-dropdown-item" href="#">Wieloletni plan rozwoju</a>
+                <a class="nav-dropdown-item" href="#">Oferty pracy</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kontakt -->
+        <a class="nav-link nav-link-plain" href="#kontakt">Kontakt</a>
+
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-aqua" href="#awarie">
+          <img class="action-icon" src="./assets/icons/warning-white.svg" alt="" />
+          Zgłoś awarię
+          <span class="chev"></span>
+        </a>
+        <a class="btn btn-navy" href="#">
+          <img class="action-icon" src="./assets/icons/user-white.svg" alt="" />
+          e-BOK
+        </a>
+        <button class="hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Nawigacja mobilna">
+
+        <div class="mob-nav-item">
+          <button class="mob-nav-toggle" aria-expanded="false">
+            Baza wiedzy ZWiK <span class="nav-chev"></span>
+          </button>
+          <div class="mob-nav-submenu">
+            <p class="mob-nav-label">Strefa ZWiK</p>
+            <a href="#">O nas</a>
+            <a href="#">Realizacje ZWiK</a>
+            <a href="#">Jakość wody</a>
+            <a href="#">Taryfy / opłaty</a>
+            <a href="#">Wieloletni plan rozwoju</a>
+            <a href="#">Dokumenty prawne</a>
+            <a href="#">Pytania i odpowiedzi</a>
+            <a href="#">RODO</a>
+            <p class="mob-nav-label">Strefa edukacji</p>
+            <a href="#">Akcja edukacja</a>
+            <a href="#">Skąd się bierze woda w kranie?</a>
+            <a href="#">Co z tym ściekiem?</a>
+            <a href="#">Pytania i odpowiedzi</a>
+          </div>
+        </div>
+
+        <div class="mob-nav-item">
+          <button class="mob-nav-toggle" aria-expanded="false">
+            Dla klienta <span class="nav-chev"></span>
+          </button>
+          <div class="mob-nav-submenu">
+            <p class="mob-nav-label">Załatw sprawę</p>
+            <a href="#">Awarie / zgłoszenia</a>
+            <a href="#">Przyłączenia do sieci</a>
+            <a href="#">Odpłatne przejęcie urządzeń</a>
+            <a href="#">Zawarcie umowy</a>
+            <a href="#">e-Faktura</a>
+            <a href="#">Reklamacje</a>
+            <a href="#">Formularze / wnioski</a>
+            <a href="#">Usługi</a>
+            <p class="mob-nav-label">Projektanci / wykonawcy</p>
+            <a href="#">Wytyczne i standardy</a>
+            <a href="#">Procedury</a>
+            <a href="#">Dokumenty</a>
+          </div>
+        </div>
+
+        <div class="mob-nav-item">
+          <button class="mob-nav-toggle" aria-expanded="false">
+            Przetargi <span class="nav-chev"></span>
+          </button>
+          <div class="mob-nav-submenu">
+            <p class="mob-nav-label">Projekty UE</p>
+            <a href="#">Feniks</a>
+            <a href="#">KPO</a>
+            <p class="mob-nav-label">Projekty własne</p>
+            <a href="#">Inwestycje</a>
+            <a href="#">Zamówienia</a>
+          </div>
+        </div>
+
+        <div class="mob-nav-item">
+          <button class="mob-nav-toggle" aria-expanded="false">
+            Aktualności <span class="nav-chev"></span>
+          </button>
+          <div class="mob-nav-submenu">
+            <a href="#">Awarie / zgłoszenia</a>
+            <a href="#">Wieloletni plan rozwoju</a>
+            <a href="#">Oferty pracy</a>
+          </div>
+        </div>
+
+        <a class="mob-nav-plain" href="#kontakt">Kontakt</a>
+
+      </nav>
+      <div class="mobile-nav-actions">
+        <a class="btn btn-aqua" href="#awarie">
+          <img class="action-icon" src="./assets/icons/warning-white.svg" alt="" />
+          Zgłoś awarię
+        </a>
+        <a class="btn btn-navy" href="#">
+          <img class="action-icon" src="./assets/icons/user-white.svg" alt="" />
+          e-BOK
+        </a>
+      </div>
+    </div>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-inner">
+
+          <!-- ROW 1 LEFT: content -->
+          <div class="hero-left">
+
+            <a class="hero-outage-alert" href="#awarie">
+              <img src="./assets/icons/small-warning.svg" alt="" class="hero-outage-icon" />
+              <span><strong>1 aktywna awaria</strong> w Gminie Police</span>
+              <span class="hero-outage-chev"></span>
+            </a>
+
+            <h1>
+              Woda, kanalizacja<br /><span class="nowrap">i sprawy mieszkańców</span><br />
+              <span class="hero-h1-accent">w jednym miejscu</span>
+            </h1>
+
+            <div class="hero-ctas">
+              <a class="btn btn-navy hero-cta-primary" href="#">
+                <img class="action-icon" src="./assets/icons/water-drop.svg" alt="" />
+                Jak załatwić sprawę
+              </a>
+              <a class="btn btn-outline" href="#faq">
+                <img class="action-icon" src="./assets/icons/drop-check.svg" alt="" />
+                Czy mogę pić kranówkę?
+              </a>
+            </div>
+
+          </div>
+
+          <!-- ROW 1 RIGHT: photo -->
+          <div class="hero-photo-wrap">
+            <img
+              src="./assets/nowe zdjecia/zwik-police-5.png"
+              alt="Hala filtrów ZWiK Police"
+              class="hero-photo"
+            />
+            <div class="hero-photo-fade" aria-hidden="true"></div>
+            <div class="hero-float-card">
+              <img src="./assets/icons/drop-check.svg" alt="" />
+              <div>
+                <span>Ostatnie badanie · 12.05.2026</span>
+                <strong>BEZ ZASTRZEŻEŃ</strong>
+                <span>Woda w pełni bezpieczna</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ROW 2: quick actions — full width -->
+          <div class="hero-quick-row" aria-labelledby="quick-actions-title">
+            <h2 class="sr-only" id="quick-actions-title">Szybkie sprawy</h2>
+            <div class="hero-action-bar">
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon" src="./assets/icons/quick-pay.svg" alt="" />
+                <span>Jak zapłacić</span>
+              </a>
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon hero-action-icon-tall" src="./assets/icons/quick-alarm.svg" alt="" />
+                <span>Awarie</span>
+              </a>
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon hero-action-icon-tall" src="./assets/icons/quick-ph.svg" alt="" />
+                <span>Jakość wody</span>
+              </a>
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon hero-action-icon-tall" src="./assets/icons/quick-doc.svg" alt="" />
+                <span>Przyłączenia</span>
+              </a>
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon" src="./assets/icons/quick-tools.svg" alt="" />
+                <span>Usługi ZWiK</span>
+              </a>
+              <a class="hero-action-item" href="#">
+                <img class="hero-action-icon hero-action-icon-tall" src="./assets/icons/quick-ebok.svg" alt="" />
+                <span>e-BOK</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- STATS BAR -->
+      <div class="stats-bar" aria-label="ZWiK Police w liczbach">
+        <div class="stats-bar-inner">
+          <div class="stats-item">
+            <img class="stats-icon" src="./assets/icons/stat-station.svg" alt="" />
+            <strong>4</strong>
+            <span>Stacje uzdatniania wody</span>
+          </div>
+          <div class="stats-divider"></div>
+          <div class="stats-item">
+            <img class="stats-icon" src="./assets/icons/stat-water.svg" alt="" />
+            <strong>184 km</strong>
+            <span>Sieci wodociągowej</span>
+          </div>
+          <div class="stats-divider"></div>
+          <div class="stats-item">
+            <img class="stats-icon" src="./assets/icons/stat-sewer.svg" alt="" />
+            <strong>159 km</strong>
+            <span>Sieci kanalizacyjnej</span>
+          </div>
+          <div class="stats-divider"></div>
+          <div class="stats-item">
+            <img class="stats-icon" src="./assets/icons/since-1992.svg" alt="" />
+            <strong>od 1992</strong>
+            <span>Dbamy o wodę w Gminie Police</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OUTAGES -->
+      <section class="outages" id="awarie">
+        <div class="section-inner outages-inner">
+
+          <div class="section-title outages-title">
+            <p class="section-label">Aktualne zdarzenia</p>
+            <h2>Awarie i planowane<br />prace w Twojej okolicy</h2>
+            <span></span>
+          </div>
+
+          <div class="map-wrap">
+            <img src="./assets/03-image-4.png" alt="Mapa awarii i planowanych prac w gminie Police" />
+          </div>
+
+          <div class="event-panel">
+            <div class="event-panel-head">
+              <span class="event-panel-title">Aktywne zdarzenia</span>
+              <span class="event-count">
+                <span class="event-counter failure">1</span>
+                <span class="event-counter planned">3</span>
+                <span class="event-counter technical">1</span>
+              </span>
+            </div>
+
+            <div class="event-list" aria-label="Lista zdarzeń">
+              <article class="event-card failure">
+                <div class="event-row">
+                  <span class="event-date">dziś · 16.05.2026</span>
+                  <a class="event-badge failure" href="#">Awaria wodociągowa</a>
+                </div>
+                <div class="event-place">
+                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
+                  <span>ul. Bankowa 12, Police</span>
+                </div>
+                <div class="event-meta">Brak wody · szacowane przywrócenie 18:00</div>
+              </article>
+
+              <article class="event-card">
+                <div class="event-row">
+                  <span class="event-date">jutro · 19.05.2026, 08:00–16:00</span>
+                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
+                </div>
+                <div class="event-place">
+                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
+                  <span>ul. Kościuszki 3, Police</span>
+                </div>
+                <div class="event-meta">Wymiana przyłącza · dotyczy bloków 3–7</div>
+              </article>
+
+              <article class="event-card">
+                <div class="event-row">
+                  <span class="event-date">20.05.2026, 07:00–15:00</span>
+                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
+                </div>
+                <div class="event-place">
+                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
+                  <span>ul. Grzybowa 50, Police</span>
+                </div>
+                <div class="event-meta">Prace konserwacyjne sieci wodociągowej</div>
+              </article>
+
+              <article class="event-card">
+                <div class="event-row">
+                  <span class="event-date">21.05.2026, 09:00–17:00</span>
+                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
+                </div>
+                <div class="event-place">
+                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
+                  <span>ul. Tanowska 8, Police</span>
+                </div>
+                <div class="event-meta">Modernizacja przepompowni ścieków</div>
+              </article>
+
+              <article class="event-card technical">
+                <div class="event-row">
+                  <span class="event-date">23.05.2026</span>
+                  <a class="event-badge technical" href="#">Prace techniczne</a>
+                </div>
+                <div class="event-place">
+                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
+                  <span>Tanowo — os. Leśne</span>
+                </div>
+                <div class="event-meta">Inspekcja sieci kanalizacyjnej · bez przerw w dostawie</div>
+              </article>
+            </div>
+
+            <a class="event-panel-cta" href="#kontakt">
+              <img class="contact-link-icon" src="./assets/icons/headset.svg" alt="" />
+              Przejdź do kontaktu
+              <span class="chev"></span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- COVERAGE -->
+      <section class="coverage" aria-labelledby="coverage-title">
+        <div class="coverage-shell section-inner">
+
+          <div class="coverage-map-feature">
+
+            <div class="coverage-feature-top">
+              <div class="coverage-feature-left">
+                <p class="section-label">
+                  <img class="coverage-label-icon" src="./assets/icons/location.svg" alt="" />
+                  Zasięg sieci
+                </p>
+                <h2 id="coverage-title">Działamy dla Ciebie<br />na terenie Gminy Police</h2>
+                <p class="coverage-desc">Sieć wodociągowa i kanalizacyjna ZWiK Police obejmuje wszystkie miejscowości Gminy Police — od Trzebieży po Tanowo.</p>
+
+                <div class="coverage-stat-row">
+                  <div class="coverage-stat">
+                    <strong>4</strong>
+                    <span>Stacje uzdatniania</span>
+                  </div>
+                  <div class="coverage-stat">
+                    <strong>184 km</strong>
+                    <span>Sieć wodociągowa</span>
+                  </div>
+                  <div class="coverage-stat">
+                    <strong>159 km</strong>
+                    <span>Sieć kanalizacyjna</span>
+                  </div>
+                </div>
+              </div>
+
+              <aside class="coverage-legend" aria-label="Legenda mapy">
+                <h3>Legenda</h3>
+                <ul>
+                  <li><span class="legend-icon legend-station"></span>Stacje uzdatniania wody</li>
+                  <li><span class="legend-icon legend-active"></span>Aktywna awaria</li>
+                  <li><span class="legend-icon legend-planned"></span>Planowane wyłączenie</li>
+                  <li><span class="legend-icon legend-technical"></span>Prace techniczne</li>
+                  <li><span class="legend-icon legend-ok"></span>Usunięto</li>
+                  <li><span class="legend-icon legend-border"></span>Granica Gminy Police</li>
+                </ul>
+              </aside>
+            </div>
+
+            <div class="coverage-map-stage">
+              <img class="coverage-map-img" src="./assets/map-gmina-police.svg" alt="Mapa Gminy Police - zasięg sieci ZWiK" />
+              <span class="map-pin pin-station pin-1" aria-hidden="true"></span>
+              <span class="map-pin pin-active pin-2" aria-hidden="true"></span>
+              <span class="map-pin pin-planned pin-3" aria-hidden="true"></span>
+              <span class="map-pin pin-technical pin-4" aria-hidden="true"></span>
+              <span class="map-pin pin-ok pin-5" aria-hidden="true"></span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="coverage-bar">
+          <div class="section-inner coverage-bar-inner">
+            <div class="coverage-bar-left">
+              <div class="coverage-bar-icon-wrap">
+                <img src="./assets/icons/info-circle.svg" alt="" class="coverage-bar-icon" />
+              </div>
+              <div>
+                <strong>Nie znalazłeś swojej miejscowości?</strong>
+                <span>Skontaktuj się z nami — pomożemy Ci szybko sprawdzić zasięg naszej sieci.</span>
+              </div>
+            </div>
+            <a class="coverage-bar-cta" href="#kontakt">
+              Przejdź do kontaktu
+              <span class="chev"></span>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+      <img src="./assets/wave-top.svg" class="water-wave-top" aria-hidden="true" alt="" />
+
+      <!-- WATER QUALITY — BENTO -->
+      <section class="water" aria-label="Jakość wody">
+        <div class="bento-inner">
+          <div class="bento-grid">
+
+            <!-- Tile 1: Title (navy, rows 1–2) -->
+            <div class="bento-tile bento-title">
+              <img class="bento-drop-icon" src="./assets/icons/water-drop.svg" alt="" />
+              <h2>Jakość wody<br />pod stałą<br />kontrolą</h2>
+              <div class="bento-badge-ok">
+                <img src="./assets/icons/badge-ok.svg" alt="" />
+                <span>BEZ ZASTRZEŻEŃ</span>
+              </div>
+              <p class="bento-date">Ostatnie badanie: <strong>12.05.2026</strong></p>
+            </div>
+
+            <!-- Tile 2: pH — with scale bar -->
+            <div class="bento-tile bento-param">
+              <img class="bento-param-icon" src="./assets/icons/water-ph.svg" alt="" />
+              <span class="bento-param-name">pH</span>
+              <div class="bento-param-content">
+                <strong class="bento-param-value">7.4</strong>
+                <div class="bento-ph-scale" aria-hidden="true">
+                  <div class="bento-ph-track">
+                    <div class="bento-ph-marker"></div>
+                  </div>
+                  <div class="bento-ph-labels">
+                    <span>0</span>
+                    <span>7</span>
+                    <span>14</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tile 3: Twardość -->
+            <div class="bento-tile bento-param">
+              <img class="bento-param-icon" src="./assets/icons/hardness.svg" alt="" />
+              <span class="bento-param-name">Twardość</span>
+              <div class="bento-param-content">
+                <strong class="bento-param-value">średnia</strong>
+                <span class="bento-param-status ok">w normie</span>
+              </div>
+            </div>
+
+            <!-- Tile 4: Mętność -->
+            <div class="bento-tile bento-ok">
+              <span class="bento-param-name">Mętność</span>
+              <div class="bento-ok-bottom">
+                <span class="bento-ok-value">Wartość</span>
+                <span class="bento-param-status ok">w normie</span>
+              </div>
+            </div>
+
+            <!-- Tile 5: Chlor -->
+            <div class="bento-tile bento-ok">
+              <span class="bento-param-name">Chlor</span>
+              <div class="bento-ok-bottom">
+                <span class="bento-ok-value">Wartość</span>
+                <span class="bento-param-status ok">w normie</span>
+              </div>
+            </div>
+
+            <!-- Tile 6: Photo (cols 1–2) -->
+            <div class="bento-tile bento-photo">
+              <img src="./assets/nowe zdjecia/zwik-police-4.png" alt="Infrastruktura ZWiK Police" />
+              <div class="bento-photo-caption">Rozbudowa infrastruktury sieci ZWiK Police</div>
+            </div>
+
+            <!-- Tile 7: Lab credentials (navy) -->
+            <div class="bento-tile bento-lab">
+              <img class="bento-lab-icon" src="./assets/icons/turbidity.svg" alt="" />
+              <p>Badania wykonane przez</p>
+              <strong>Laboratorium ZWiK Police</strong>
+              <span>PN-EN ISO/IEC 17025:2018</span>
+              <img class="bento-seal" src="./assets/icons/seal.svg" alt="Gwarancja jakości ZWiK Police" />
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <div class="water-exit" aria-hidden="true"></div>
+
+      <!-- FAQ -->
+      <section class="faq" id="faq">
+        <div class="section-inner faq-inner">
+
+          <div class="faq-left">
+            <div class="section-title">
+              <h2>Najczęstsze pytania</h2>
+              <span></span>
+            </div>
+            <p>Szybkie odpowiedzi dla mieszkańców Gminy Police.</p>
+
+            <div class="accordion" role="list">
+              <article class="faq-item" role="listitem">
+                <h3>
+                  <span class="plus"></span>
+                  Jak zgłosić stan wodomierza?
+                  <i></i>
+                </h3>
+                <p>Stan wodomierza możesz zgłosić online przez <b>e-BOK</b> w zakładce „Zgłoś stan wodomierza" lub telefonicznie pod numerem <b>91 42 41 310</b>.<br />Zalecamy podawanie odczytów w ostatnich dniach każdego miesiąca.</p>
+              </article>
+              <article class="faq-item" role="listitem">
+                <h3><span class="plus"></span>Gdzie znajdę numer konta do płatności?<i></i></h3>
+                <p>Numer konta bankowego znajdziesz na fakturze w polu „Rachunek bankowy" lub po zalogowaniu do <b>e-BOK</b> w zakładce „Płatności". W razie wątpliwości skontaktuj się z Biurem Obsługi Klienta pod numerem <b>91 42 41 310</b>.</p>
+              </article>
+              <article class="faq-item" role="listitem">
+                <h3><span class="plus"></span>Jak sprawdzić aktualne wyłączenia wody?<i></i></h3>
+                <p>Aktualne wyłączenia i awarie są widoczne w sekcji <b>„Awarie i planowane prace"</b> na tej stronie — mapa pokazuje zdarzenia w Twojej okolicy w czasie rzeczywistym. Możesz też zadzwonić na numer <b>994</b> (pogotowie wodociągowe, całą dobę).</p>
+              </article>
+              <article class="faq-item" role="listitem">
+                <h3><span class="plus"></span>Jak zgłosić awarię?<i></i></h3>
+                <p>Zadzwoń na numer <b>994</b> (pogotowie wodociągowe) lub <b>91 312 31 45</b> — działamy całą dobę, 7 dni w tygodniu. Podaj dokładny adres, opis sytuacji i swój numer kontaktowy. Możesz też skorzystać z <b>formularza online</b> w zakładce „Awarie / zgłoszenia".</p>
+              </article>
+              <article class="faq-item" role="listitem">
+                <h3><span class="plus"></span>Jak załatwić sprawę przez e-BOK?<i></i></h3>
+                <p>Wejdź na stronę <b>e-BOK</b> i zaloguj się danymi klienta (numer umowy i hasło). W panelu możesz zgłosić stan wodomierza, pobrać faktury, sprawdzić historię płatności i wysłać wiadomość do obsługi. Przy pierwszym logowaniu skorzystaj z opcji „Zarejestruj się" — potrzebujesz numeru umowy z faktury.</p>
+              </article>
+            </div>
+
+            <div class="faq-actions">
+              <a class="contact-link" href="#kontakt">
+                <img class="contact-link-icon" src="./assets/icons/headset.svg" alt="" />
+                Przejdź do kontaktu
+                <span class="chev"></span>
+              </a>
+              <a class="more-link" href="#">Zobacz więcej odpowiedzi</a>
+            </div>
+          </div>
+
+          <aside class="emergency-card" aria-label="Zgłoś awarię">
+            <div class="emergency-top">
+              <h2>Awaria?</h2>
+              <span><span class="warning-small"></span>Całodobowo</span>
+            </div>
+            <p>Zgłoś awarię wodociągową lub kanalizacyjną — działamy całą dobę.</p>
+
+            <div class="phone-panel">
+              <div>
+                <img class="phone-panel-icon" src="./assets/icons/phone-border.svg" alt="" />
+                <b>994</b>
+                <small>Pogotowie wodociągowe</small>
+              </div>
+              <div>
+                <img class="phone-panel-icon" src="./assets/icons/phone-border.svg" alt="" />
+                <b>91 312 31 45</b>
+                <small>Dział techniczny</small>
+              </div>
+            </div>
+
+            <h3>Jak zgłosić awarię?</h3>
+            <ol>
+              <li>
+                <span>1</span>
+                <div>
+                  <b>Zadzwoń lub opisz problem</b>
+                  <small>Skontaktuj się telefonicznie lub przez formularz online.</small>
+                </div>
+              </li>
+              <li>
+                <span>2</span>
+                <div>
+                  <b>Podaj adres i szczegóły</b>
+                  <small>Przekaż dokładną lokalizację oraz opis sytuacji.</small>
+                </div>
+              </li>
+              <li>
+                <span>3</span>
+                <div>
+                  <b>Dyżurny przekaże zgłoszenie</b>
+                  <small>Niezwłocznie przekażemy zgłoszenie do odpowiednich służb.</small>
+                </div>
+              </li>
+            </ol>
+
+            <div class="emergency-actions">
+              <a class="btn btn-aqua" href="#">
+                <img class="action-icon" src="./assets/icons/small-warning.svg" alt="" />
+                Zgłoś awarię
+                <span class="chev"></span>
+              </a>
+              <a class="btn btn-aqua" href="#">
+                <img class="action-icon" src="./assets/icons/small-drop.svg" alt="" />
+                Sprawdź wyłączenia
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+      <div class="faq-footer-bridge" aria-hidden="true"></div>
+
+    </main>
+
+    <footer class="site-footer" id="kontakt">
+
+      <!-- Top bar: logo + search -->
+      <div class="footer-top">
+        <div class="footer-top-inner">
+          <a class="footer-logo" href="#" aria-label="ZWiK Police – strona główna">
+            <img src="./assets/02-logo2b-preview-rev-2-1.png" alt="ZWiK Police" />
+          </a>
+          <div class="footer-search-wrap">
+            <p class="footer-search-label">Nie możesz czegoś znaleźć?</p>
+            <form class="footer-search" role="search" action="#" method="get">
+              <input
+                class="footer-search-input"
+                type="search"
+                name="q"
+                placeholder="Wpisz temat lub pytanie…"
+                aria-label="Szukaj na stronie ZWiK Police"
+              />
+              <button class="footer-search-btn" type="submit" aria-label="Szukaj">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M11.5 11.5L16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main link grid -->
+      <div class="footer-grid-outer">
+        <div class="footer-grid">
+
+          <!-- Col 1: About + contact -->
+          <div class="footer-col footer-col-about">
+            <p class="footer-tagline">Dostarczamy czystą wodę i odprowadzamy ścieki dla wszystkich mieszkańców Gminy Police. Działamy niezawodnie od 1992 roku.</p>
+            <address class="footer-address">
+              <a href="https://maps.google.com/?q=ul.+Tanowska+8,+Police" target="_blank" rel="noopener" class="footer-contact-row">
+                <span class="footer-contact-text">
+                  <b><img src="./assets/icons/location.svg" alt="" class="footer-contact-icon" />Siedziba</b>
+                  ul. Tanowska 8, 72-010 Police
+                </span>
+              </a>
+              <a href="tel:914231311" class="footer-contact-row">
+                <span class="footer-contact-text">
+                  <b><img src="./assets/icons/phone.svg" alt="" class="footer-contact-icon" />Biuro obsługi klienta</b>
+                  91 42 31 311
+                </span>
+              </a>
+              <a href="tel:994" class="footer-contact-row footer-contact-emergency">
+                <span class="footer-contact-text">
+                  <b><img src="./assets/icons/phone.svg" alt="" class="footer-contact-icon" />Pogotowie wodociągowe</b>
+                  <strong class="footer-emergency-number">994</strong>
+                </span>
+              </a>
+            </address>
+          </div>
+
+          <!-- Col 2: Baza wiedzy — Strefa ZWiK -->
+          <nav class="footer-col" aria-label="Strefa ZWiK">
+            <p class="footer-col-heading">Strefa ZWiK</p>
+            <a href="#">O nas</a>
+            <a href="#">Realizacje ZWiK</a>
+            <a href="#">Jakość wody</a>
+            <a href="#">Taryfy / opłaty</a>
+            <a href="#">Wieloletni plan rozwoju</a>
+            <a href="#">Dokumenty prawne</a>
+            <a href="#">Pytania i odpowiedzi</a>
+            <a href="#">RODO</a>
+          </nav>
+
+          <!-- Col 3: Edukacja + Aktualności -->
+          <nav class="footer-col" aria-label="Edukacja i aktualności">
+            <p class="footer-col-heading">Strefa edukacji</p>
+            <a href="#">Akcja edukacja</a>
+            <a href="#">Skąd się bierze woda w kranie?</a>
+            <a href="#">Co z tym ściekiem?</a>
+            <a href="#">Pytania i odpowiedzi</a>
+            <p class="footer-col-heading footer-col-heading-gap">Aktualności</p>
+            <a href="#">Awarie / zgłoszenia</a>
+            <a href="#">Wieloletni plan rozwoju</a>
+            <a href="#">Oferty pracy</a>
+          </nav>
+
+          <!-- Col 4: Dla klienta -->
+          <nav class="footer-col" aria-label="Dla klienta">
+            <p class="footer-col-heading">Załatw sprawę</p>
+            <a href="#">Awarie / zgłoszenia</a>
+            <a href="#">Przyłączenia do sieci</a>
+            <a href="#">Odpłatne przejęcie urządzeń</a>
+            <a href="#">Zawarcie umowy</a>
+            <a href="#">e-Faktura</a>
+            <a href="#">Reklamacje</a>
+            <a href="#">Formularze / wnioski</a>
+            <a href="#">Usługi</a>
+          </nav>
+
+          <!-- Col 5: Projektanci + Przetargi -->
+          <nav class="footer-col" aria-label="Projektanci i przetargi">
+            <p class="footer-col-heading">Projektanci / wykonawcy</p>
+            <a href="#">Wytyczne i standardy</a>
+            <a href="#">Procedury</a>
+            <a href="#">Dokumenty</a>
+            <p class="footer-col-heading footer-col-heading-gap">Projekty UE</p>
+            <a href="#">Feniks</a>
+            <a href="#">KPO</a>
+            <p class="footer-col-heading footer-col-heading-gap">Projekty własne</p>
+            <a href="#">Inwestycje</a>
+            <a href="#">Zamówienia</a>
+          </nav>
+
+        </div>
+      </div>
+
+      <!-- Bottom strip -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <span>© 2026 Zakład Wodociągów i Kanalizacji w Policach sp. z o.o. Wszelkie prawa zastrzeżone.</span>
+          <div class="footer-legal">
+            <a href="#">Polityka prywatności</a>
+            <a href="#">RODO</a>
+            <a href="#">Deklaracja dostępności</a>
+            <a href="#">BIP</a>
+          </div>
+        </div>
+      </div>
+
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

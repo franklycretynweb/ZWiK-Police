@@ -1,0 +1,62 @@
+[
+  {
+    "id": "51:1399",
+    "name": "ChatGPT Image Maj 25 2026 UI UX Design 3",
+    "ref": "7ea274ff72b98ae3606efbde8d875f99fe56d35c",
+    "box": {
+      "x": 3127,
+      "y": -20,
+      "width": 666,
+      "height": 474
+    },
+    "file": "assets/01-chatgpt-image-maj-25-2026-ui-ux-design-3.png"
+  },
+  {
+    "id": "51:1401",
+    "name": "logo2b_preview_rev_2 1",
+    "ref": "d0a36b0ccc3b03393254a8c9d2a30181edd73d0a",
+    "box": {
+      "x": 2039,
+      "y": -247,
+      "width": 249,
+      "height": 90
+    },
+    "file": "assets/02-logo2b-preview-rev-2-1.png"
+  },
+  {
+    "id": "51:2063",
+    "name": "image 4",
+    "ref": "a74ca571d5c952779f5002cc6e846712b377455f",
+    "box": {
+      "x": 2163,
+      "y": 1269,
+      "width": 897,
+      "height": 884
+    },
+    "file": "assets/03-image-4.png"
+  },
+  {
+    "id": "68:5817",
+    "name": "zwik-police-1 1",
+    "ref": "8731adf8267f13917e6906e3f29cb8b6c7366b53",
+    "box": {
+      "x": 2988,
+      "y": 4580,
+      "width": 918,
+      "height": 688
+    },
+    "file": "assets/04-zwik-police-1-1.png"
+  },
+  {
+    "id": "57:4482",
+    "name": "image 5",
+    "ref": "705e9d95971b52857e95571a1aa3d16991226533",
+    "box": {
+      "x": -6673,
+      "y": 666,
+      "width": 677,
+      "height": 727
+    },
+    "file": "assets/05-image-5.png"
+  }
+]

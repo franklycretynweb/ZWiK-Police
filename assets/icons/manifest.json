@@ -1,0 +1,117 @@
+[
+  {
+    "id": "87:935",
+    "name": "warning-white",
+    "file": "assets/icons/warning-white.svg"
+  },
+  {
+    "id": "87:945",
+    "name": "user-white",
+    "file": "assets/icons/user-white.svg"
+  },
+  {
+    "id": "87:947",
+    "name": "meter-white",
+    "file": "assets/icons/meter-white.svg"
+  },
+  {
+    "id": "87:953",
+    "name": "quick-pay",
+    "file": "assets/icons/quick-pay.svg"
+  },
+  {
+    "id": "87:970",
+    "name": "quick-alarm",
+    "file": "assets/icons/quick-alarm.svg"
+  },
+  {
+    "id": "87:985",
+    "name": "quick-ph",
+    "file": "assets/icons/quick-ph.svg"
+  },
+  {
+    "id": "87:993",
+    "name": "quick-doc",
+    "file": "assets/icons/quick-doc.svg"
+  },
+  {
+    "id": "87:1000",
+    "name": "quick-tools",
+    "file": "assets/icons/quick-tools.svg"
+  },
+  {
+    "id": "87:1007",
+    "name": "quick-tools-alt",
+    "file": "assets/icons/quick-tools-alt.svg"
+  },
+  {
+    "id": "87:1044",
+    "name": "event-tap",
+    "file": "assets/icons/event-tap.svg"
+  },
+  {
+    "id": "87:1049",
+    "name": "event-pin",
+    "file": "assets/icons/event-pin.svg"
+  },
+  {
+    "id": "87:1013",
+    "name": "mail",
+    "file": "assets/icons/mail.svg"
+  },
+  {
+    "id": "87:1017",
+    "name": "contact-pin",
+    "file": "assets/icons/contact-pin.svg"
+  },
+  {
+    "id": "87:1029",
+    "name": "step-1",
+    "file": "assets/icons/step-1.svg"
+  },
+  {
+    "id": "87:1034",
+    "name": "step-2",
+    "file": "assets/icons/step-2.svg"
+  },
+  {
+    "id": "87:1039",
+    "name": "step-3",
+    "file": "assets/icons/step-3.svg"
+  },
+  {
+    "id": "87:1078",
+    "name": "headset",
+    "file": "assets/icons/headset.svg"
+  },
+  {
+    "id": "87:1080",
+    "name": "water-drop",
+    "file": "assets/icons/water-drop.svg"
+  },
+  {
+    "id": "87:1095",
+    "name": "hardness",
+    "file": "assets/icons/hardness.svg"
+  },
+  {
+    "id": "87:1100",
+    "name": "flask",
+    "file": "assets/icons/flask.svg"
+  },
+  {
+    "id": "87:1105",
+    "name": "badge-ok",
+    "file": "assets/icons/badge-ok.svg"
+  },
+  {
+    "id": "87:1120",
+    "name": "drop-check",
+    "file": "assets/icons/drop-check.svg"
+  },
+  {
+    "id": "87:1132",
+    "name": "chlor",
+    "file": "assets/icons/chlor.svg"
+  }
+]
