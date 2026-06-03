@@ -4,28 +4,61 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ZWiK Police</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Fonts loaded locally via @font-face in style.css -->
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
+
+    <!-- Skip links (WCAG 2.4.1) -->
+    <nav class="skip-links" aria-label="Przejdź do">
+      <a href="#main-content" class="skip-link">Przejdź do treści</a>
+      <a href="#main-nav" class="skip-link">Przejdź do menu</a>
+      <a href="#kontakt" class="skip-link">Przejdź do stopki</a>
+    </nav>
+
+    <div class="pre-header">
+      <div class="pre-header-inner">
+        <div class="pre-header-social" aria-label="Media społecznościowe">
+          <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="X (Twitter)"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.87.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.7 31.7 0 0 0 24 12a31.7 31.7 0 0 0-.5-5.81zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.97.24 2.44.41.61.24 1.05.52 1.51.98.46.46.74.9.98 1.51.17.47.36 1.27.41 2.44.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.97-.41 2.44-.24.61-.52 1.05-.98 1.51-.46.46-.9.74-1.51.98-.47.17-1.27.36-2.44.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.97-.24-2.44-.41a4.06 4.06 0 0 1-1.51-.98 4.06 4.06 0 0 1-.98-1.51c-.17-.47-.36-1.27-.41-2.44C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.24-1.97.41-2.44.24-.61.52-1.05.98-1.51a4.06 4.06 0 0 1 1.51-.98c.47-.17 1.27-.36 2.44-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.16 1.35A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.35 2.16a5.88 5.88 0 0 0 2.16 1.35c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.16-1.35 5.88 5.88 0 0 0 1.35-2.16c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.35-2.16A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg></a>
+        </div>
+        <div class="pre-header-a11y" role="group" aria-label="Ustawienia dostępności">
+          <span class="pre-header-a11y-label">Rozmiar:</span>
+          <button class="font-size-btn is-active" data-size="default" aria-label="Domyślny rozmiar czcionki" title="Domyślny">A</button>
+          <button class="font-size-btn" data-size="large" aria-label="Powiększona czcionka" title="Powiększona">A+</button>
+          <button class="font-size-btn" data-size="xlarge" aria-label="Bardzo duża czcionka" title="Bardzo duża">A++</button>
+          <span class="pre-header-divider" aria-hidden="true"></span>
+          <span class="pre-header-a11y-label">Kontrast:</span>
+          <button class="contrast-btn is-active" data-contrast="default" aria-label="Kontrast domyślny" title="Domyślny">
+            <span class="contrast-swatch contrast-swatch--default"></span>
+          </button>
+          <button class="contrast-btn" data-contrast="high" aria-label="Wysoki kontrast" title="Wysoki kontrast">
+            <span class="contrast-swatch contrast-swatch--high"></span>
+          </button>
+          <span class="pre-header-divider" aria-hidden="true"></span>
+          <a href="#" class="pre-header-decl-link">Deklaracja dostępności</a>
+        </div>
+      </div>
+    </div>
 
     <header class="site-header">
       <a class="logo" href="#" aria-label="ZWiK Police – strona główna">
         <img src="./assets/02-logo2b-preview-rev-2-1.png" alt="ZWiK Police" />
       </a>
-      <nav class="main-nav" aria-label="Główna nawigacja">
+      <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+
+        <!-- Strona Główna -->
+        <a class="nav-link nav-link-plain" href="#">Strona Główna</a>
 
         <!-- Baza wiedzy ZWiK -->
         <div class="nav-item has-dropdown">
           <button class="nav-link" aria-expanded="false" aria-haspopup="true">
             Baza wiedzy ZWiK <span class="nav-chev"></span>
           </button>
-          <div class="nav-dropdown" role="menu">
+          <div class="nav-dropdown">
             <div class="nav-dropdown-inner cols-2">
               <div class="nav-col">
                 <p class="nav-group-label">Strefa ZWiK</p>
@@ -54,7 +87,7 @@
           <button class="nav-link" aria-expanded="false" aria-haspopup="true">
             Dla klienta <span class="nav-chev"></span>
           </button>
-          <div class="nav-dropdown" role="menu">
+          <div class="nav-dropdown">
             <div class="nav-dropdown-inner cols-2">
               <div class="nav-col">
                 <p class="nav-group-label">Załatw sprawę</p>
@@ -82,7 +115,7 @@
           <button class="nav-link" aria-expanded="false" aria-haspopup="true">
             Przetargi <span class="nav-chev"></span>
           </button>
-          <div class="nav-dropdown" role="menu">
+          <div class="nav-dropdown">
             <div class="nav-dropdown-inner cols-2 cols-narrow">
               <div class="nav-col">
                 <p class="nav-group-label">Projekty UE</p>
@@ -103,7 +136,7 @@
           <button class="nav-link" aria-expanded="false" aria-haspopup="true">
             Aktualności <span class="nav-chev"></span>
           </button>
-          <div class="nav-dropdown" role="menu">
+          <div class="nav-dropdown">
             <div class="nav-dropdown-inner cols-1">
               <div class="nav-col">
                 <a class="nav-dropdown-item" href="#">Awarie / zgłoszenia</a>
@@ -136,6 +169,8 @@
 
     <div class="mobile-nav-overlay" id="mobile-nav" aria-hidden="true">
       <nav aria-label="Nawigacja mobilna">
+
+        <a class="mob-nav-plain" href="#">Strona Główna</a>
 
         <div class="mob-nav-item">
           <button class="mob-nav-toggle" aria-expanded="false">
@@ -220,7 +255,7 @@
       </div>
     </div>
 
-    <main>
+    <main id="main-content">
 
       <!-- HERO -->
       <section class="hero">
@@ -229,14 +264,8 @@
           <!-- ROW 1 LEFT: content -->
           <div class="hero-left">
 
-            <a class="hero-outage-alert" href="#awarie">
-              <img src="./assets/icons/small-warning.svg" alt="" class="hero-outage-icon" />
-              <span><strong>1 aktywna awaria</strong> w Gminie Police</span>
-              <span class="hero-outage-chev"></span>
-            </a>
-
             <h1>
-              Woda, kanalizacja<br /><span class="nowrap">i sprawy mieszkańców</span><br />
+              <span class="h1-l1">Woda, kanalizacja</span><br /><span class="h1-l2 nowrap">i sprawy mieszkańców</span><br />
               <span class="hero-h1-accent">w jednym miejscu</span>
             </h1>
 
@@ -245,11 +274,19 @@
                 <img class="action-icon" src="./assets/icons/water-drop.svg" alt="" />
                 Jak załatwić sprawę
               </a>
-              <a class="btn btn-outline" href="#faq">
-                <img class="action-icon" src="./assets/icons/drop-check.svg" alt="" />
+              <a class="btn btn-outline btn-quality" href="#faq">
+                <span class="quality-cta-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2.25C9 2.25 4.25 7.05 4.25 10.1C4.25 12.78 6.38 15 9 15C11.62 15 13.75 12.78 13.75 10.1C13.75 7.05 9 2.25 9 2.25Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/><path d="M6.9 10.15L8.35 11.55L11.2 8.45" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
                 Czy mogę pić kranówkę?
               </a>
             </div>
+
+            <a class="hero-outage-alert" href="#awarie">
+              <svg class="hero-outage-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M22 8c0-2.3-.8-4.3-2-6"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/><path d="M4 2C2.8 3.7 2 5.7 2 8"/></svg>
+              <span><strong>1 aktywna awaria</strong> w Gminie Police</span>
+              <span class="hero-outage-chev"></span>
+            </a>
 
           </div>
 
@@ -303,288 +340,405 @@
           </div>
 
         </div>
-      </section>
 
-      <!-- STATS BAR -->
-      <div class="stats-bar" aria-label="ZWiK Police w liczbach">
-        <div class="stats-bar-inner">
-          <div class="stats-item">
-            <img class="stats-icon" src="./assets/icons/stat-station.svg" alt="" />
-            <strong>4</strong>
-            <span>Stacje uzdatniania wody</span>
-          </div>
-          <div class="stats-divider"></div>
-          <div class="stats-item">
-            <img class="stats-icon" src="./assets/icons/stat-water.svg" alt="" />
-            <strong>184 km</strong>
-            <span>Sieci wodociągowej</span>
-          </div>
-          <div class="stats-divider"></div>
-          <div class="stats-item">
-            <img class="stats-icon" src="./assets/icons/stat-sewer.svg" alt="" />
-            <strong>159 km</strong>
-            <span>Sieci kanalizacyjnej</span>
-          </div>
-          <div class="stats-divider"></div>
-          <div class="stats-item">
-            <img class="stats-icon" src="./assets/icons/since-1992.svg" alt="" />
-            <strong>od 1992</strong>
-            <span>Dbamy o wodę w Gminie Police</span>
+        <!-- STATS BAR — inside hero so it's always above the fold -->
+        <div class="stats-bar" aria-label="ZWiK Police w liczbach">
+          <div class="stats-bar-inner">
+            <div class="stats-item">
+              <img class="stats-icon" src="./assets/icons/stat-station.svg" alt="" />
+              <strong>4</strong>
+              <span>Stacje uzdatniania wody</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-item">
+              <img class="stats-icon" src="./assets/icons/stat-water.svg" alt="" />
+              <strong>184 km</strong>
+              <span>Sieci wodociągowej</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-item">
+              <img class="stats-icon" src="./assets/icons/stat-sewer.svg" alt="" />
+              <strong>159 km</strong>
+              <span>Sieci kanalizacyjnej</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-item">
+              <img class="stats-icon" src="./assets/icons/since-1992.svg" alt="" />
+              <strong>od 1992</strong>
+              <span>Dbamy o wodę w Gminie Police</span>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- OUTAGES -->
-      <section class="outages" id="awarie">
-        <div class="section-inner outages-inner">
+      <!-- OUTAGES — V1: Status Board (screen reference) -->
+      <section class="outages-c" id="awarie">
+        <div class="outages-c-inner">
+          <div class="sc-wrap">
 
-          <div class="section-title outages-title">
-            <p class="section-label">Aktualne zdarzenia</p>
-            <h2>Awarie i planowane<br />prace w Twojej okolicy</h2>
-            <span></span>
-          </div>
-
-          <div class="map-wrap">
-            <img src="./assets/03-image-4.png" alt="Mapa awarii i planowanych prac w gminie Police" />
-          </div>
-
-          <div class="event-panel">
-            <div class="event-panel-head">
-              <span class="event-panel-title">Aktywne zdarzenia</span>
-              <span class="event-count">
-                <span class="event-counter failure">1</span>
-                <span class="event-counter planned">3</span>
-                <span class="event-counter technical">1</span>
-              </span>
+            <!-- 1. HEADER -->
+            <div class="sc-header">
+              <div class="sc-header-left">
+                <h2 class="sc-heading">Status sieci wod-kan</h2>
+                <p class="sc-subtitle">Sprawdź aktywne awarie, planowane wyłączenia i prace techniczne na terenie Gminy Police.</p>
+              </div>
+              <div class="sc-header-right">
+                <div class="sc-last-update">
+                  <span>Ostatnia aktualizacja:</span>
+                  <time datetime="2026-05-16T10:23">dziś, 16.05.2026, godz. 10:23</time>
+                </div>
+              </div>
             </div>
 
-            <div class="event-list" aria-label="Lista zdarzeń">
-              <article class="event-card failure">
-                <div class="event-row">
-                  <span class="event-date">dziś · 16.05.2026</span>
-                  <a class="event-badge failure" href="#">Awaria wodociągowa</a>
+            <!-- 3. FEATURED FAILURE CARD -->
+            <article class="sc-feat" role="region" aria-label="Aktywna awaria: ul. Bankowa 12, Police">
+              <div class="sc-feat-left">
+                <div class="sc-feat-toprow">
+                  <span class="sc-live-badge">
+                    <span class="sc-live-dot"></span>NA ŻYWO
+                  </span>
+                  <span class="sc-feat-typename">Aktywna awaria</span>
                 </div>
-                <div class="event-place">
-                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
-                  <span>ul. Bankowa 12, Police</span>
+                <div class="sc-feat-location">
+                  <svg width="15" height="15" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="6" r="2.5" stroke="#E11D48" stroke-width="1.3"/><path d="M7 1C4.2 1 2 3.2 2 6c0 3 5 6.5 5 6.5s5-3.5 5-6.5C12 3.2 9.8 1 7 1z" stroke="#E11D48" stroke-width="1.3"/></svg>
+                  <h3 class="sc-feat-addr">ul. Bankowa 12, Police</h3>
                 </div>
-                <div class="event-meta">Brak wody · szacowane przywrócenie 18:00</div>
-              </article>
+                <p class="sc-feat-impact">Brak wody w dostawie — ekipa naprawcza na miejscu</p>
+                <div class="sc-feat-timechips">
+                  <div class="sc-timechip">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><circle cx="6.5" cy="6.5" r="5.5" stroke="#64748B" stroke-width="1.2"/><path d="M6.5 4v3l1.5 1" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <div><span>Zgłoszono:</span><strong>10:23</strong></div>
+                  </div>
+                  <div class="sc-timechip">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><circle cx="6.5" cy="6.5" r="5.5" stroke="#64748B" stroke-width="1.2"/><path d="M6.5 4v3l1.5 1" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <div><span>Szacowane przywrócenie:</span><strong>~18:00</strong></div>
+                  </div>
+                </div>
+                <div class="sc-tl">
+                  <div class="sc-tl-track">
+                    <div class="sc-tl-fill"></div>
+                    <div class="sc-tl-node sc-tl-node--done">
+                      <div class="sc-tl-dot"></div>
+                      <div class="sc-tl-lw"><span class="sc-tl-name">Zgłoszono</span><time class="sc-tl-time" datetime="2026-05-16T10:23">10:23</time></div>
+                    </div>
+                    <div class="sc-tl-node sc-tl-node--active">
+                      <div class="sc-tl-dot"></div>
+                      <div class="sc-tl-lw"><span class="sc-tl-name">W trakcie naprawy</span><time class="sc-tl-time" datetime="2026-05-16">teraz</time></div>
+                    </div>
+                    <div class="sc-tl-node sc-tl-node--future">
+                      <div class="sc-tl-dot"></div>
+                      <div class="sc-tl-lw"><span class="sc-tl-name">Przywrócenie</span><time class="sc-tl-time" datetime="2026-05-16T18:00">~18:00</time></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="sc-feat-right">
+                <div class="sc-feat-right-icon"><svg width="32" height="28" viewBox="0 0 24 22" fill="none" aria-hidden="true"><circle cx="8" cy="6" r="3.5" stroke="#E11D48" stroke-width="1.5"/><path d="M2 20c0-3.314 2.686-6 6-6h4c3.314 0 6 2.686 6 6" stroke="#E11D48" stroke-width="1.5" stroke-linecap="round"/><circle cx="17" cy="7" r="2.5" stroke="#E11D48" stroke-width="1.5"/><path d="M21 20c0-2.209-1.791-4-4-4" stroke="#E11D48" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                <p class="sc-feat-right-heading">Masz podobny problem?</p>
+                <p class="sc-feat-right-sub">Zgłoś — pomożesz nam działać szybciej.</p>
+                <a href="#" class="sc-btn-red">Zgłoś podobny problem</a>
+                <a href="#" class="sc-btn-outline">Szczegóły zdarzenia <span>→</span></a>
+              </div>
+            </article>
 
-              <article class="event-card">
-                <div class="event-row">
-                  <span class="event-date">jutro · 19.05.2026, 08:00–16:00</span>
-                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
-                </div>
-                <div class="event-place">
-                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
-                  <span>ul. Kościuszki 3, Police</span>
-                </div>
-                <div class="event-meta">Wymiana przyłącza · dotyczy bloków 3–7</div>
-              </article>
+            <!-- 4. PLANNED WORKS TABLE -->
+            <div class="sc-planned">
+              <div class="sc-planned-header">
+                <h3 class="sc-planned-heading">Planowane prace i wyłączenia</h3>
+                <a class="sc-planned-all" href="#">Zobacz wszystkie <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+              <div class="sc-planned-list">
 
-              <article class="event-card">
-                <div class="event-row">
-                  <span class="event-date">20.05.2026, 07:00–15:00</span>
-                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
+                <div class="sc-row">
+                  <div class="sc-row-icon"><svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="rgba(37,99,235,.1)"/><rect x="10" y="12" width="18" height="16" rx="2" stroke="#2563EB" stroke-width="1.5"/><path d="M10 17h18" stroke="#2563EB" stroke-width="1.5"/><path d="M14 9v5M24 9v5" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                  <span class="sc-badge sc-badge--planned">Planowane wyłączenie</span>
+                  <div class="sc-row-addr">
+                    <strong>ul. Kościuszki 3, Police</strong>
+                    <span>Wymiana przyłącza · dotyczy bloków 3–7</span>
+                  </div>
+                  <div class="sc-row-date"><span>19.05.2026</span><span class="sc-row-day">poniedziałek</span></div>
+                  <div class="sc-row-time"><span>08:00 – 16:00</span><span class="sc-row-dur">8 godzin</span></div>
+                  <a class="sc-row-btn" href="#">Szczegóły →</a>
                 </div>
-                <div class="event-place">
-                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
-                  <span>ul. Grzybowa 50, Police</span>
-                </div>
-                <div class="event-meta">Prace konserwacyjne sieci wodociągowej</div>
-              </article>
 
-              <article class="event-card">
-                <div class="event-row">
-                  <span class="event-date">21.05.2026, 09:00–17:00</span>
-                  <a class="event-badge planned" href="#">Planowane wyłączenie</a>
+                <div class="sc-row">
+                  <div class="sc-row-icon"><svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="rgba(37,99,235,.1)"/><rect x="10" y="12" width="18" height="16" rx="2" stroke="#2563EB" stroke-width="1.5"/><path d="M10 17h18" stroke="#2563EB" stroke-width="1.5"/><path d="M14 9v5M24 9v5" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                  <span class="sc-badge sc-badge--planned">Planowane wyłączenie</span>
+                  <div class="sc-row-addr">
+                    <strong>ul. Grzybowa 50, Police</strong>
+                    <span>Prace konserwacyjne sieci wodociągowej</span>
+                  </div>
+                  <div class="sc-row-date"><span>20.05.2026</span><span class="sc-row-day">wtorek</span></div>
+                  <div class="sc-row-time"><span>07:00 – 15:00</span><span class="sc-row-dur">8 godzin</span></div>
+                  <a class="sc-row-btn" href="#">Szczegóły →</a>
                 </div>
-                <div class="event-place">
-                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
-                  <span>ul. Tanowska 8, Police</span>
-                </div>
-                <div class="event-meta">Modernizacja przepompowni ścieków</div>
-              </article>
 
-              <article class="event-card technical">
-                <div class="event-row">
-                  <span class="event-date">23.05.2026</span>
-                  <a class="event-badge technical" href="#">Prace techniczne</a>
+                <div class="sc-row">
+                  <div class="sc-row-icon"><svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="rgba(37,99,235,.1)"/><rect x="10" y="12" width="18" height="16" rx="2" stroke="#2563EB" stroke-width="1.5"/><path d="M10 17h18" stroke="#2563EB" stroke-width="1.5"/><path d="M14 9v5M24 9v5" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                  <span class="sc-badge sc-badge--planned">Planowane wyłączenie</span>
+                  <div class="sc-row-addr">
+                    <strong>ul. Tanowska 8, Police</strong>
+                    <span>Modernizacja przepompowni ścieków</span>
+                  </div>
+                  <div class="sc-row-date"><span>21.05.2026</span><span class="sc-row-day">środa</span></div>
+                  <div class="sc-row-time"><span>09:00 – 17:00</span><span class="sc-row-dur">8 godzin</span></div>
+                  <a class="sc-row-btn" href="#">Szczegóły →</a>
                 </div>
-                <div class="event-place">
-                  <img class="pin-svg" src="./assets/icons/event-pin.svg" alt="" />
-                  <span>Tanowo — os. Leśne</span>
+
+                <div class="sc-row">
+                  <div class="sc-row-icon"><svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="rgba(217,119,6,.1)"/><g transform="translate(6.5, 7.5)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div>
+                  <span class="sc-badge sc-badge--technical">Prace techniczne</span>
+                  <div class="sc-row-addr">
+                    <strong>Tanowo — os. Leśne</strong>
+                    <span>Inspekcja sieci kanalizacyjnej · bez przerw w dostawie</span>
+                  </div>
+                  <div class="sc-row-date"><span>23.05.2026</span><span class="sc-row-day">piątek</span></div>
+                  <div class="sc-row-time"><span>Cały dzień</span><span class="sc-row-dur">bez przerw</span></div>
+                  <a class="sc-row-btn" href="#">Szczegóły →</a>
                 </div>
-                <div class="event-meta">Inspekcja sieci kanalizacyjnej · bez przerw w dostawie</div>
-              </article>
+
+              </div>
             </div>
 
-            <a class="event-panel-cta" href="#kontakt">
-              <img class="contact-link-icon" src="./assets/icons/headset.svg" alt="" />
-              Przejdź do kontaktu
-              <span class="chev"></span>
+            <!-- 5. CO MOŻESZ ZROBIĆ -->
+            <div class="sc-tips">
+              <h3 class="sc-tips-heading">Co możesz zrobić?</h3>
+              <div class="sc-tips-grid">
+                <div class="sc-tip">
+                  <div class="sc-tip-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7.5" stroke="currentColor" stroke-width="1.6"/><path d="M17 17L21 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+                  <p>Sprawdź, czy Twój adres <a href="#" class="sc-tip-link">znajduje się na liście zdarzeń.</a></p>
+                </div>
+                <div class="sc-tip">
+                  <div class="sc-tip-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+                  <p>Przygotuj zapas wody przy planowanym wyłączeniu.</p>
+                </div>
+                <div class="sc-tip">
+                  <div class="sc-tip-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+                  <p>Nie widzisz swojej ulicy? <a href="#" class="sc-tip-link">Zgłoś podobny problem. <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- AKTUALNOŚCI -->
+      <section class="news" aria-labelledby="news-title">
+        <div class="news-inner">
+
+          <div class="news-header">
+            <div>
+              <span class="news-label">Aktualności</span>
+              <h2 id="news-title" class="news-heading">Co nowego w ZWiK</h2>
+            </div>
+            <a class="news-all-link" href="#">
+              Zobacz wszystkie
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
+          </div>
+
+          <div class="news-grid">
+
+            <article class="news-card news-card--featured">
+              <div class="news-card-meta">
+                <time datetime="2026-05-28">28 maja 2026</time>
+                <span class="news-card-tag news-card-tag--invest">Inwestycje</span>
+              </div>
+              <span class="news-card-status">Najnowsza informacja</span>
+              <h3 class="news-card-title">Modernizacja stacji uzdatniania wody w Trzebieży zakończona</h3>
+              <p class="news-card-excerpt">Zakończyliśmy prace modernizacyjne na stacji uzdatniania wody w Trzebieży. Nowe filtry węglowe i system UV zapewnią jeszcze wyższą jakość wody dla mieszkańców.</p>
+              <a class="news-card-link" href="#" aria-label="Czytaj więcej: Modernizacja stacji uzdatniania wody w Trzebieży zakończona">
+                Czytaj więcej
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card-meta">
+                <time datetime="2026-05-20">20 maja 2026</time>
+                <span class="news-card-tag news-card-tag--info">Komunikat</span>
+              </div>
+              <h3 class="news-card-title">Nowa taryfa za wodę i ścieki od 1 lipca 2026</h3>
+              <p class="news-card-excerpt">Informujemy, że od 1 lipca 2026 r. obowiązywać będzie nowa taryfa za zbiorowe zaopatrzenie w wodę i zbiorowe odprowadzanie ścieków, zatwierdzona przez Wody Polskie.</p>
+              <a class="news-card-link" href="#" aria-label="Czytaj więcej: Nowa taryfa za wodę i ścieki od 1 lipca 2026">
+                Czytaj więcej
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card-meta">
+                <time datetime="2026-05-12">12 maja 2026</time>
+                <span class="news-card-tag news-card-tag--invest">Inwestycje</span>
+              </div>
+              <h3 class="news-card-title">Budowa kolektora sanitarnego w Tanowie — etap II</h3>
+              <p class="news-card-excerpt">Ruszyły prace przy drugim etapie budowy kolektora sanitarnego w Tanowie. Inwestycja obejmie ul. Leśną i os. Zielone, zakończenie planowane na Q4 2026.</p>
+              <a class="news-card-link" href="#" aria-label="Czytaj więcej: Budowa kolektora sanitarnego w Tanowie — etap II">
+                Czytaj więcej
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </article>
+
           </div>
 
         </div>
       </section>
 
       <!-- COVERAGE -->
-      <section class="coverage" aria-labelledby="coverage-title">
-        <div class="coverage-shell section-inner">
+      <section class="coverage coverage-v2" aria-labelledby="coverage-title">
+        <div class="section-inner">
+          <div class="coverage-v2-card">
 
-          <div class="coverage-map-feature">
+            <!-- LEFT: info -->
+            <div class="coverage-v2-info">
+              <h2 id="coverage-title" class="coverage-v2-heading">Nasz obszar działania</h2>
+              <p class="coverage-v2-subtitle">Dostarczamy wodę i odprowadzamy ścieki na terenie <strong>Gminy Police</strong> — 19 miejscowości, ponad 40 000 mieszkańców.</p>
 
-            <div class="coverage-feature-top">
-              <div class="coverage-feature-left">
-                <p class="section-label">
-                  <img class="coverage-label-icon" src="./assets/icons/location.svg" alt="" />
-                  Zasięg sieci
-                </p>
-                <h2 id="coverage-title">Działamy dla Ciebie<br />na terenie Gminy Police</h2>
-                <p class="coverage-desc">Sieć wodociągowa i kanalizacyjna ZWiK Police obejmuje wszystkie miejscowości Gminy Police — od Trzebieży po Tanowo.</p>
-
-                <div class="coverage-stat-row">
-                  <div class="coverage-stat">
-                    <strong>4</strong>
-                    <span>Stacje uzdatniania</span>
-                  </div>
-                  <div class="coverage-stat">
-                    <strong>184 km</strong>
-                    <span>Sieć wodociągowa</span>
-                  </div>
-                  <div class="coverage-stat">
-                    <strong>159 km</strong>
-                    <span>Sieć kanalizacyjna</span>
-                  </div>
+              <div class="coverage-localities" aria-label="Lista obsługiwanych miejscowości">
+                <div class="coverage-chips">
+                  <span class="coverage-chip">Police</span>
+                  <span class="coverage-chip">Jasienica</span>
+                  <span class="coverage-chip">Trzebież</span>
+                  <span class="coverage-chip">Tanowo</span>
+                  <span class="coverage-chip">Mścięcino</span>
+                  <span class="coverage-chip">Przęsocin</span>
+                  <span class="coverage-chip">Pilchowo</span>
+                  <span class="coverage-chip">Siedlice</span>
+                  <span class="coverage-chip">Sierakowo</span>
+                  <span class="coverage-chip">Niekłończyca</span>
+                  <span class="coverage-chip">Drogoradz</span>
+                  <span class="coverage-chip">Uniemyśl</span>
+                  <span class="coverage-chip">Dębostrów</span>
+                  <span class="coverage-chip">Trzeszczyn</span>
+                  <span class="coverage-chip">Węgornik</span>
+                  <span class="coverage-chip">Tatynia</span>
+                  <span class="coverage-chip">Wieńkowo</span>
+                  <span class="coverage-chip">Leśno Górne</span>
+                  <span class="coverage-chip">Bartoszewo</span>
                 </div>
               </div>
 
-              <aside class="coverage-legend" aria-label="Legenda mapy">
-                <h3>Legenda</h3>
-                <ul>
-                  <li><span class="legend-icon legend-station"></span>Stacje uzdatniania wody</li>
-                  <li><span class="legend-icon legend-active"></span>Aktywna awaria</li>
-                  <li><span class="legend-icon legend-planned"></span>Planowane wyłączenie</li>
-                  <li><span class="legend-icon legend-technical"></span>Prace techniczne</li>
-                  <li><span class="legend-icon legend-ok"></span>Usunięto</li>
-                  <li><span class="legend-icon legend-border"></span>Granica Gminy Police</li>
-                </ul>
-              </aside>
+              <div class="coverage-v2-cta-bar">
+                <a href="#awarie" class="coverage-v2-cta-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
+                  Wyłączenia wody
+                </a>
+                <a href="#faq" class="coverage-v2-cta-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Jakość wody
+                </a>
+                <a href="tel:994" class="coverage-v2-cta-link coverage-v2-cta-link--emergency" aria-label="Zadzwoń: 994 – Pogotowie wodociągowe">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.62 4.33 2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  994
+                </a>
+              </div>
             </div>
 
-            <div class="coverage-map-stage">
-              <img class="coverage-map-img" src="./assets/map-gmina-police.svg" alt="Mapa Gminy Police - zasięg sieci ZWiK" />
-              <span class="map-pin pin-station pin-1" aria-hidden="true"></span>
-              <span class="map-pin pin-active pin-2" aria-hidden="true"></span>
-              <span class="map-pin pin-planned pin-3" aria-hidden="true"></span>
-              <span class="map-pin pin-technical pin-4" aria-hidden="true"></span>
-              <span class="map-pin pin-ok pin-5" aria-hidden="true"></span>
+            <!-- RIGHT: map -->
+            <div class="coverage-v2-map-wrap">
+              <img
+                src="./assets/mapagminy.png"
+                alt="Mapa obszaru działania ZWiK Police — Gmina Police"
+                class="coverage-v2-map"
+              />
             </div>
 
           </div>
-
         </div>
-
-        <div class="coverage-bar">
-          <div class="section-inner coverage-bar-inner">
-            <div class="coverage-bar-left">
-              <div class="coverage-bar-icon-wrap">
-                <img src="./assets/icons/info-circle.svg" alt="" class="coverage-bar-icon" />
-              </div>
-              <div>
-                <strong>Nie znalazłeś swojej miejscowości?</strong>
-                <span>Skontaktuj się z nami — pomożemy Ci szybko sprawdzić zasięg naszej sieci.</span>
-              </div>
-            </div>
-            <a class="coverage-bar-cta" href="#kontakt">
-              Przejdź do kontaktu
-              <span class="chev"></span>
-            </a>
-          </div>
-        </div>
-
       </section>
 
-      <img src="./assets/wave-top.svg" class="water-wave-top" aria-hidden="true" alt="" />
+      <!-- WATER QUALITY — BENTO V2 -->
+      <section class="bv2-section" aria-label="Jakość wody">
+        <div class="bv2-container">
+          <div class="bv2-grain" aria-hidden="true"></div>
+          <div class="bv2-grid">
 
-      <!-- WATER QUALITY — BENTO -->
-      <section class="water" aria-label="Jakość wody">
-        <div class="bento-inner">
-          <div class="bento-grid">
-
-            <!-- Tile 1: Title (navy, rows 1–2) -->
-            <div class="bento-tile bento-title">
-              <img class="bento-drop-icon" src="./assets/icons/water-drop.svg" alt="" />
-              <h2>Jakość wody<br />pod stałą<br />kontrolą</h2>
-              <div class="bento-badge-ok">
-                <img src="./assets/icons/badge-ok.svg" alt="" />
-                <span>BEZ ZASTRZEŻEŃ</span>
-              </div>
-              <p class="bento-date">Ostatnie badanie: <strong>12.05.2026</strong></p>
+            <!-- Tile 1: Title (col1, rows 1–2) -->
+            <div class="bv2-tile bv2-title">
+              <h2 class="bv2-title-heading">NASZA WODA JEST</h2>
+              <img class="bv2-title-badge" src="./assets/icons/badge-ok.svg" alt="Bez zastrzeżeń" />
+              <p class="bv2-title-caption">Regularnie badamy jakość wody</p>
+              <p class="bv2-title-date">Ostatnie badanie: 12.05.2026</p>
             </div>
 
-            <!-- Tile 2: pH — with scale bar -->
-            <div class="bento-tile bento-param">
-              <img class="bento-param-icon" src="./assets/icons/water-ph.svg" alt="" />
-              <span class="bento-param-name">pH</span>
-              <div class="bento-param-content">
-                <strong class="bento-param-value">7.4</strong>
-                <div class="bento-ph-scale" aria-hidden="true">
-                  <div class="bento-ph-track">
-                    <div class="bento-ph-marker"></div>
+            <!-- Tile 2: pH -->
+            <div class="bv2-tile bv2-ph">
+              <img class="bv2-icon" src="./assets/icons/water-ph-v2.svg" alt="" />
+              <span class="bv2-label">pH</span>
+              <div class="bv2-value-area">
+                <strong class="bv2-value">7.4</strong>
+                <div class="bv2-ph-scale">
+                  <div class="bv2-ph-track">
+                    <div class="bv2-ph-marker"></div>
                   </div>
-                  <div class="bento-ph-labels">
-                    <span>0</span>
-                    <span>7</span>
-                    <span>14</span>
+                  <div class="bv2-ph-labels">
+                    <span>0</span><span>7</span><span>14</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Tile 3: Twardość -->
-            <div class="bento-tile bento-param">
-              <img class="bento-param-icon" src="./assets/icons/hardness.svg" alt="" />
-              <span class="bento-param-name">Twardość</span>
-              <div class="bento-param-content">
-                <strong class="bento-param-value">średnia</strong>
-                <span class="bento-param-status ok">w normie</span>
+            <div class="bv2-tile bv2-hardness">
+              <img class="bv2-icon" src="./assets/icons/hardness-v2.svg" alt="" />
+              <span class="bv2-label">Twardość</span>
+              <div class="bv2-value-area">
+                <strong class="bv2-value">średnia</strong>
+                <div class="bv2-status">
+                  <span class="bv2-status-dot"></span>
+                  <span class="bv2-status-text">w normie</span>
+                </div>
               </div>
             </div>
 
             <!-- Tile 4: Mętność -->
-            <div class="bento-tile bento-ok">
-              <span class="bento-param-name">Mętność</span>
-              <div class="bento-ok-bottom">
-                <span class="bento-ok-value">Wartość</span>
-                <span class="bento-param-status ok">w normie</span>
+            <div class="bv2-tile bv2-turbidity">
+              <img class="bv2-icon-lg" src="./assets/icons/turbidity-v2.svg" alt="" />
+              <span class="bv2-label">Mętność</span>
+              <div class="bv2-bottom">
+                <div class="bv2-val-row">
+                  <strong class="bv2-value">0.12</strong>
+                  <span class="bv2-unit">NTU</span>
+                </div>
+                <div class="bv2-status">
+                  <span class="bv2-status-dot"></span>
+                  <span class="bv2-status-text">w normie</span>
+                </div>
               </div>
             </div>
 
             <!-- Tile 5: Chlor -->
-            <div class="bento-tile bento-ok">
-              <span class="bento-param-name">Chlor</span>
-              <div class="bento-ok-bottom">
-                <span class="bento-ok-value">Wartość</span>
-                <span class="bento-param-status ok">w normie</span>
+            <div class="bv2-tile bv2-chlor">
+              <img class="bv2-icon-lg" src="./assets/icons/chlor-v2.svg" alt="" />
+              <span class="bv2-label">Chlor</span>
+              <div class="bv2-bottom">
+                <div class="bv2-val-row">
+                  <strong class="bv2-value">0.12</strong>
+                  <span class="bv2-unit">mg/l</span>
+                </div>
+                <div class="bv2-status">
+                  <span class="bv2-status-dot"></span>
+                  <span class="bv2-status-text">w normie</span>
+                </div>
               </div>
             </div>
 
-            <!-- Tile 6: Photo (cols 1–2) -->
-            <div class="bento-tile bento-photo">
-              <img src="./assets/nowe zdjecia/zwik-police-4.png" alt="Infrastruktura ZWiK Police" />
-              <div class="bento-photo-caption">Rozbudowa infrastruktury sieci ZWiK Police</div>
+            <!-- Tile 6: Photo (cols 1–2, row 3) -->
+            <div class="bv2-tile bv2-photo">
+              <div class="bv2-photo-caption">
+                <p>Aktualne wyniki badań i archiwalne raporty dla mieszkańców.</p>
+                <a href="#">Zobacz archiwalne wyniki</a>
+              </div>
             </div>
 
-            <!-- Tile 7: Lab credentials (navy) -->
-            <div class="bento-tile bento-lab">
-              <img class="bento-lab-icon" src="./assets/icons/turbidity.svg" alt="" />
-              <p>Badania wykonane przez</p>
-              <strong>Laboratorium ZWiK Police</strong>
-              <span>PN-EN ISO/IEC 17025:2018</span>
-              <img class="bento-seal" src="./assets/icons/seal.svg" alt="Gwarancja jakości ZWiK Police" />
+            <!-- Tile 7: Lab (col 3, row 3) -->
+            <div class="bv2-tile bv2-lab">
+              <img class="bv2-lab-icon" src="./assets/icons/turbidity.svg" alt="" />
+              <p class="bv2-lab-meta">Badania wykonane przez</p>
+              <strong class="bv2-lab-name">Laboratorium ZWiK Police</strong>
+              <span class="bv2-lab-cert">PN-EN ISO/IEC 17025:2018</span>
+              <img class="bv2-lab-seal" src="./assets/icons/seal-v2.svg" alt="Gwarancja jakości ZWiK Police" />
             </div>
 
           </div>
@@ -604,30 +758,56 @@
             <p>Szybkie odpowiedzi dla mieszkańców Gminy Police.</p>
 
             <div class="accordion" role="list">
-              <article class="faq-item" role="listitem">
+              <div class="faq-item" role="listitem">
                 <h3>
-                  <span class="plus"></span>
-                  Jak zgłosić stan wodomierza?
-                  <i></i>
+                  <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-1">
+                    <span class="plus" aria-hidden="true"></span>
+                    Jak zgłosić stan wodomierza?
+                    <i aria-hidden="true"></i>
+                  </button>
                 </h3>
-                <p>Stan wodomierza możesz zgłosić online przez <b>e-BOK</b> w zakładce „Zgłoś stan wodomierza" lub telefonicznie pod numerem <b>91 42 41 310</b>.<br />Zalecamy podawanie odczytów w ostatnich dniach każdego miesiąca.</p>
-              </article>
-              <article class="faq-item" role="listitem">
-                <h3><span class="plus"></span>Gdzie znajdę numer konta do płatności?<i></i></h3>
-                <p>Numer konta bankowego znajdziesz na fakturze w polu „Rachunek bankowy" lub po zalogowaniu do <b>e-BOK</b> w zakładce „Płatności". W razie wątpliwości skontaktuj się z Biurem Obsługi Klienta pod numerem <b>91 42 41 310</b>.</p>
-              </article>
-              <article class="faq-item" role="listitem">
-                <h3><span class="plus"></span>Jak sprawdzić aktualne wyłączenia wody?<i></i></h3>
-                <p>Aktualne wyłączenia i awarie są widoczne w sekcji <b>„Awarie i planowane prace"</b> na tej stronie — mapa pokazuje zdarzenia w Twojej okolicy w czasie rzeczywistym. Możesz też zadzwonić na numer <b>994</b> (pogotowie wodociągowe, całą dobę).</p>
-              </article>
-              <article class="faq-item" role="listitem">
-                <h3><span class="plus"></span>Jak zgłosić awarię?<i></i></h3>
-                <p>Zadzwoń na numer <b>994</b> (pogotowie wodociągowe) lub <b>91 312 31 45</b> — działamy całą dobę, 7 dni w tygodniu. Podaj dokładny adres, opis sytuacji i swój numer kontaktowy. Możesz też skorzystać z <b>formularza online</b> w zakładce „Awarie / zgłoszenia".</p>
-              </article>
-              <article class="faq-item" role="listitem">
-                <h3><span class="plus"></span>Jak załatwić sprawę przez e-BOK?<i></i></h3>
-                <p>Wejdź na stronę <b>e-BOK</b> i zaloguj się danymi klienta (numer umowy i hasło). W panelu możesz zgłosić stan wodomierza, pobrać faktury, sprawdzić historię płatności i wysłać wiadomość do obsługi. Przy pierwszym logowaniu skorzystaj z opcji „Zarejestruj się" — potrzebujesz numeru umowy z faktury.</p>
-              </article>
+                <p id="faq-answer-1">Stan wodomierza możesz zgłosić online przez <b>e-BOK</b> w zakładce „Zgłoś stan wodomierza" lub telefonicznie pod numerem <b>91 42 41 310</b>.<br />Zalecamy podawanie odczytów w ostatnich dniach każdego miesiąca.</p>
+              </div>
+              <div class="faq-item" role="listitem">
+                <h3>
+                  <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-2">
+                    <span class="plus" aria-hidden="true"></span>
+                    Gdzie znajdę numer konta do płatności?
+                    <i aria-hidden="true"></i>
+                  </button>
+                </h3>
+                <p id="faq-answer-2">Numer konta bankowego znajdziesz na fakturze w polu „Rachunek bankowy" lub po zalogowaniu do <b>e-BOK</b> w zakładce „Płatności". W razie wątpliwości skontaktuj się z Biurem Obsługi Klienta pod numerem <b>91 42 41 310</b>.</p>
+              </div>
+              <div class="faq-item" role="listitem">
+                <h3>
+                  <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-3">
+                    <span class="plus" aria-hidden="true"></span>
+                    Jak sprawdzić aktualne wyłączenia wody?
+                    <i aria-hidden="true"></i>
+                  </button>
+                </h3>
+                <p id="faq-answer-3">Aktualne wyłączenia i awarie są widoczne w sekcji <b>„Awarie i planowane prace"</b> na tej stronie — mapa pokazuje zdarzenia w Twojej okolicy w czasie rzeczywistym. Możesz też zadzwonić na numer <b>994</b> (pogotowie wodociągowe, całą dobę).</p>
+              </div>
+              <div class="faq-item" role="listitem">
+                <h3>
+                  <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-4">
+                    <span class="plus" aria-hidden="true"></span>
+                    Jak zgłosić awarię?
+                    <i aria-hidden="true"></i>
+                  </button>
+                </h3>
+                <p id="faq-answer-4">Zadzwoń na numer <b>994</b> (pogotowie wodociągowe) lub <b>91 312 31 45</b> — działamy całą dobę, 7 dni w tygodniu. Podaj dokładny adres, opis sytuacji i swój numer kontaktowy. Możesz też skorzystać z <b>formularza online</b> w zakładce „Awarie / zgłoszenia".</p>
+              </div>
+              <div class="faq-item" role="listitem">
+                <h3>
+                  <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-5">
+                    <span class="plus" aria-hidden="true"></span>
+                    Jak załatwić sprawę przez e-BOK?
+                    <i aria-hidden="true"></i>
+                  </button>
+                </h3>
+                <p id="faq-answer-5">Wejdź na stronę <b>e-BOK</b> i zaloguj się danymi klienta (numer umowy i hasło). W panelu możesz zgłosić stan wodomierza, pobrać faktury, sprawdzić historię płatności i wysłać wiadomość do obsługi. Przy pierwszym logowaniu skorzystaj z opcji „Zarejestruj się" — potrzebujesz numeru umowy z faktury.</p>
+              </div>
             </div>
 
             <div class="faq-actions">
@@ -642,20 +822,20 @@
 
           <aside class="emergency-card" aria-label="Zgłoś awarię">
             <div class="emergency-top">
-              <h2>Awaria?</h2>
-              <span><span class="warning-small"></span>Całodobowo</span>
+              <h3>Awaria?</h3>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" stroke="#E11D48" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v4" stroke="#E11D48" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="#E11D48"/></svg>Całodobowo</span>
             </div>
             <p>Zgłoś awarię wodociągową lub kanalizacyjną — działamy całą dobę.</p>
 
             <div class="phone-panel">
               <div>
                 <img class="phone-panel-icon" src="./assets/icons/phone-border.svg" alt="" />
-                <b>994</b>
+                <a href="tel:994"><b>994</b></a>
                 <small>Pogotowie wodociągowe</small>
               </div>
               <div>
                 <img class="phone-panel-icon" src="./assets/icons/phone-border.svg" alt="" />
-                <b>91 312 31 45</b>
+                <a href="tel:913123145"><b>91 312 31 45</b></a>
                 <small>Dział techniczny</small>
               </div>
             </div>
@@ -694,6 +874,7 @@
               <a class="btn btn-aqua" href="#">
                 <img class="action-icon" src="./assets/icons/small-drop.svg" alt="" />
                 Sprawdź wyłączenia
+                <span class="chev"></span>
               </a>
             </div>
           </aside>
@@ -828,11 +1009,33 @@
             <a href="#">Deklaracja dostępności</a>
             <a href="#">BIP</a>
           </div>
+          <div class="footer-realizacja">
+            <span>Realizacja:</span>
+            <a href="https://ssi.pl" target="_blank" rel="noopener">
+              <img src="./assets/ssi_logo.svg" alt="SSI" class="footer-ssi-logo" />
+            </a>
+          </div>
         </div>
       </div>
 
     </footer>
 
     <script src="./script.js"></script>
+
+  <!-- ═══ VERSION SWITCHER ═══ -->
+  <div id="vsw-spacer" style="height:42px;flex-shrink:0;" aria-hidden="true"></div>
+  <div id="vsw" style="position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#111;border-top:1px solid #272727;height:42px;display:flex;align-items:center;padding:0 24px;gap:4px;font-family:'Inter',system-ui,sans-serif;font-size:11px;">
+    <span style="color:#555;text-transform:uppercase;font-size:9px;letter-spacing:1px;margin-right:14px;white-space:nowrap;">ZWiK Police</span>
+    <a href="../index.html" style="padding:5px 13px;border-radius:5px;text-decoration:none;font-weight:600;color:#888;" onmouseover="this.style.color='#ddd'" onmouseout="this.style.color='#888'">Root</a>
+    <a href="../v1/index.html" style="padding:5px 13px;border-radius:5px;text-decoration:none;font-weight:600;background:#2a2a2a;color:#f0f0f0;border:1px solid #3d3d3d;">V1</a>
+    <a href="../v2/index.html" style="padding:5px 13px;border-radius:5px;text-decoration:none;font-weight:600;color:#888;" onmouseover="this.style.color='#ddd'" onmouseout="this.style.color='#888'">V2</a>
+    <a href="../v3/index.html" style="padding:5px 13px;border-radius:5px;text-decoration:none;font-weight:600;color:#888;" onmouseover="this.style.color='#ddd'" onmouseout="this.style.color='#888'">V3</a>
+    <span id="vsw-label" style="color:#555;margin-left:10px;font-style:italic;font-size:10px;">Base</span>
+    <div style="margin-left:auto;display:flex;align-items:center;gap:20px;">
+      <span style="color:#444;font-size:9px;letter-spacing:.6px;text-transform:uppercase;">Design Explorer</span>
+      <button onclick="document.getElementById('vsw').remove();document.getElementById('vsw-spacer').remove()" style="background:none;border:none;color:#555;cursor:pointer;font-size:20px;line-height:1;padding:0 6px;" onmouseover="this.style.color='#ccc'" onmouseout="this.style.color='#555'" title="Ukryj">×</button>
+    </div>
+  </div>
+
   </body>
 </html>
