@@ -1746,11 +1746,11 @@ mark {
   width: 148px;
   height: 48px;
   flex-shrink: 0;
-  opacity: .55;
+  opacity: .9;
   transition: opacity var(--t-fast);
 }
 
-.footer-logo:hover { opacity: .85; }
+.footer-logo:hover { opacity: 1; }
 
 .footer-logo img {
   width: 100%;
